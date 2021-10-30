@@ -11,4 +11,12 @@ and then use it in all the plugin configuration file (assuming most plugins supp
 
 ## Configuration
 
-The 
+For details about how to use the configuration property file, read the [Configuration](Configuration) page.
+
+## Testing
+
+To test your configuration, you can always manually resolve your custom placeholders by running the command `papi parse me <placeholder>`. For the example above, it would look like this (prefix for all custom placeholders is always `%custompapi_`):
+
+```
+/papi parse me %custompapi_homepage%
+```
