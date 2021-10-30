@@ -15,7 +15,7 @@ With this example, the placeholder `%custompapi_rankHeroTab%` could then be used
 
 ### Internal Placeholder References
 
-Sometimes you also want to avoid redundant text labels within this configuration file, like the redundant text "HERO" in the example above. For that, you can basically define an "internal" constant, i.e. a property whose value is used by other placeholder properties. To reference a property from another one, the string must be the name of the referenced property, prefixed by `${` and followed by `}`. Example:
+Sometimes you also want to avoid redundant text labels within this configuration file, like the redundant text "HERO" in the example above, including the color code prefix "&5". For that, you can basically define an "internal" constant, i.e. a property whose value is used by other placeholder properties. To reference a property from another one, the string must be the name of the referenced property, prefixed by `${` and followed by `}`. Example:
 
 ```
 rankHero=&5HERO
