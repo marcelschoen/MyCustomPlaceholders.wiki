@@ -20,3 +20,9 @@ To test your configuration, you can always manually resolve your custom placehol
 ```
 /papi parse me %custompapi_homepage%
 ```
+
+Known Issues / Limitations
+
+* There are parts in the plugin that are currently not very efficiently written (String parsing operations). So it may not be advised to use placeholder values with internal references (`${...}`) in places where they are resolved several times per second, e.g. a scoreboard.
+* Also, currently the placeholder values are fix (apart from using other placeholders). In the future, some kind of dynamic scripting functionality may be introduced (possibly using Apache JEXL) to allow to apply string operations, mathematical functions etc. to the values.
+
